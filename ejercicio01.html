@@ -1,0 +1,32 @@
+<html lang="es">
+<head>
+    <title>Contador Básico</title>
+    <style>
+        #contador {
+            font-size: 2rem;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="contador">0</div>
+    <button onclick="incrementar()">Incrementar</button>
+    <button onclick="resetear()">Restablecer</button>
+
+    <script>
+        let valor = 0;
+
+        function incrementar() {
+            valor++;
+            document.getElementById('contador').innerText = valor;
+        }
+
+        function resetear() {
+            valor = 0;
+            document.getElementById('contador').innerText = valor;
+        }
+    </script>
+
+</body>
+</html>
